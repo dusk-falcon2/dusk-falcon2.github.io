@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花一区９１网_豆花一区９１网品牌资讯_豆花一区９１网生活方式</title>
+<meta name="description" content="豆花一区９１网品牌官方网站，分享豆花一区９１网的产品理念、内容栏目、城市活动与用户故事，呈现清爽细腻的生活方式体验。">
+<meta name="keywords" content="豆花一区９１网,豆花一区９１网品牌,豆花一区９１网资讯">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231a6b5f'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23f3e7c9'>豆</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "豆花一区９１网",
+  "url": "https://www.douhua91.example",
+  "description": "豆花一区９１网是一个围绕豆花风味与清爽生活方式展开内容分享的品牌网站。",
+  "foundingDate": "2019-04-18",
+  "slogan": "一碗豆花，一种清亮的日常",
+  "areaServed": "中国"
+}
+</script>
+<style>
+:root{
+  --brand:#1a6b5f;
+  --brand-deep:#124b43;
+  --brand-soft:#e3f2ee;
+  --accent:#e0a13a;
+  --accent-soft:#fdf1dc;
+  --ink:#1f2b2a;
+  --ink-soft:#4a5a58;
+  --line:#d8e4e1;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(18,75,67,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:.5em 1em;border-radius:8px;z-index:99}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.05rem,2vw,1.3rem);
+  font-weight:800;color:var(--brand-deep);
+  letter-spacing:.03em;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#2e9f8c);
+  color:#fdf1dc;display:grid;place-items:center;
+  font-size:1rem;flex:0 0 auto;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.3rem}
+.nav a{
+  padding:.45em .8em;border-radius:99px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:500;text-decoration:none;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45em .7em;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 340px at 88% -10%,var(--accent-soft),transparent 70%),
+    radial-gradient(700px 320px at 5% 110%,var(--brand-soft),transparent 70%),
+    linear-gradient(160deg,#fbfdfc,#eef7f4);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.tagline{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.85rem;font-weight:700;letter-spacing:.08em;
+  padding:.3em .9em;border-radius:99px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.65em 1.4em;border-radius:99px;font-weight:700;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:var(--brand-deep);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  background:#fff;font-size:.82rem;color:var(--ink-soft);padding:.65em 1em;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;
+  margin-top:1.6rem;max-width:32em;
+}
+.hero-stats div{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7em .9em;
+}
+.hero-stats strong{display:block;color:var(--brand-deep);font-size:1.25rem}
+.hero-stats span{font-size:.8rem;color:var(--ink-soft)}
+/* section shell */
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:46em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+.eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+/* grid cards */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:0 2px 8px rgba(18,75,67,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8d2}
+.card h3{margin-bottom:.4em;color:var(--brand-deep)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0}
+.badge{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.18em .7em;
+  border-radius:99px;background:var(--accent-soft);color:#8a5b0b;margin-bottom:.7em;
+}
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:.6em}
+.checks{list-style:none;padding:0;margin:0}
+.checks li{position:relative;padding-left:1.7em;margin-bottom:.6em;color:var(--ink-soft)}
+.checks li::before{
+  content:"✓";position:absolute;left:0;top:.05em;color:#fff;background:var(--brand);
+  width:1.2em;height:1.2em;border-radius:50%;font-size:.75rem;
+  display:grid;place-items:center;font-weight:800;
+}
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4em 1em;border-radius:99px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:.3em .3em .3em 1em;
+}
+.search-box input{
+  border:0;outline:0;font:inherit;font-size:.9rem;background:transparent;
+  width:min(220px,42vw);color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:99px;
+  padding:.42em 1.05em;font:inherit;font-size:.85rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.filter-empty{
+  display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;
+  color:var(--ink-soft);text-align:center;background:#fff;
+}
+.filter-empty.show{display:block}
+/* article list */
+.article{
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;margin-bottom:1rem;transition:box-shadow .2s,transform .2s;
+}
+.article:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.article .meta{font-size:.8rem;color:#7a8b88;margin-bottom:.35em}
+.article h3{font-size:1.1rem;margin-bottom:.3em}
+.article p{font-size:.92rem;color:var(--ink-soft);margin:0}
+.article .tag{font-size:.75rem;color:var(--brand-deep);background:var(--brand-soft);padding:.15em .65em;border-radius:99px;white-space:nowrap}
+.article-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:99px;
+  font:inherit;font-size:.8rem;padding:.3em .85em;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35em;transition:all .15s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#8a5b0b;font-weight:700}
+.mini-btn.on-like{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;
+  padding:1em 1.2em;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  color:var(--brand-deep);
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s}
+.faq-q[aria-expanded="true"]::after{content:"－"}
+.faq-a{display:none;padding:0 1.2em 1.1em;color:var(--ink-soft);font-size:.94rem}
+.faq-a.open{display:block}
+/* comments */
+.comment-list{list-style:none;padding:0;margin:0 0 1rem}
+.comment-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.9em 1.1em;margin-bottom:.7rem;font-size:.93rem;
+}
+.comment-list strong{color:var(--brand-deep)}
+.comment-list .time{font-size:.78rem;color:#7a8b88;margin-left:.5em;font-weight:400}
+.comment-hidden{display:none}
+/* footer */
+.site-footer{background:var(--brand-deep);color:#cfe6e0;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:0}
+.site-footer a{color:#e8f5f1}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;margin-bottom:1.8rem}
+.footer-grid h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+.footer-grid ul{list-style:none;padding:0;margin:0}
+.footer-grid li{margin-bottom:.45em;font-size:.9rem}
+.footer-brand p{font-size:.9rem;color:#a9cdc5;max-width:26em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9dc3ba;
+}
+/* toast & modal & back top */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7em 1.3em;border-radius:99px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s;z-index:200;
+  box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:18px;bottom:20px;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;place-items:center;
+}
+#backTop.show{display:grid}
+#backTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,40,36,.5);z-index:180;
+  display:none;place-items:center;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 20px 60px rgba(0,0,0,.25);
+}
+.modal h3{color:var(--brand-deep)}
+.modal p{color:var(--ink-soft);font-size:.93rem}
+.modal-close{
+  margin-top:.6rem;border:1px solid var(--line);background:var(--bg);border-radius:99px;
+  padding:.45em 1.1em;font:inherit;font-weight:700;color:var(--brand-deep);cursor:pointer;
+}
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    gap:.2rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7em 1em}
+  .header-inner{position:relative}
+  .split{grid-template-columns:1fr}
+  .split figure{order:-1}
+  .article{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+}
+@media (max-width:560px){
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="豆花一区９１网首页">
+      <span class="dot" aria-hidden="true">豆</span>豆花一区９１网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#origin" class="active">品牌起源</a>
+      <a href="#craft">风味工艺</a>
+      <a href="#topics">内容栏目</a>
+      <a href="#scene">城市场景</a>
+      <a href="#voices">用户故事</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">品牌官方网站 · 清爽日常研究所</span>
+        <h1 id="hero-title">豆花一区９１网：把一碗豆花的清亮，端进城市人的日常</h1>
+        <p class="lead">豆花一区９１网从一碗温润的豆花出发，记录风味、工艺与生活场景。平台以内容栏目、城市活动与用户共创为主线，让豆花一区９１网成为更多人了解豆花、走进清爽生活方式的入口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">阅读品牌栏目</a>
+          <a class="btn btn-ghost" href="#voices">查看用户故事</a>
+        </div>
+        <div class="hero-stats" role="list" aria-label="豆花一区９１网数据概览">
+          <div role="listitem"><strong>108</strong><span>城市覆盖场景</span></div>
+          <div role="listitem"><strong>460+</strong><span>风味内容记录</span></div>
+          <div role="listitem"><strong>7 年</strong><span>持续深耕豆花</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=70" alt="豆花一区９１网品牌主视觉，白瓷碗中细腻豆花配桂花与糖水" width="900" height="675" loading="eager">
+        <figcaption>豆花一区９１网主视觉：白瓷碗中细腻豆花，点缀桂花与清甜糖水。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="origin" aria-labelledby="origin-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Origin</p>
+        <h2 id="origin-title">豆花一区９１网的起点：一碗讲究温度的豆花</h2>
+        <p>豆花一区９１网最初只是几位食品爱好者的记录本，用来写下各地豆花的口感差异与制作细节。随着内容不断累积，豆花一区９１网逐渐形成清晰的品牌语言：清亮、细腻、不急不躁。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="badge">2019 · 品牌萌芽</span>
+          <h3>从一份口感笔记开始</h3>
+          <p>第一批内容来自十二座城市的早市摊点，豆花一区９１网用统一的描述方式记录嫩度、甜咸与回甘，形成可比较的风味档案。</p>
+        </article>
+        <article class="card">
+          <span class="badge">2022 · 栏目成型</span>
+          <h3>内容结构逐步稳定</h3>
+          <p>豆花一区９１网把内容分成工艺观察、城市寻味与日常餐桌三条主线，让读者可以按兴趣阅读，也让品牌表达更连贯。</p>
+        </article>
+        <article class="card">
+          <span class="badge">2025 · 用户共创</span>
+          <h3>让更多人参与记录</h3>
+          <p>豆花一区９１网开放用户投稿与点评，鼓励分享家中的豆花做法与城市里的小店记忆，品牌内容因此更加立体。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="craft" aria-labelledby="craft-title">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517673400267-0251440c45dc?auto=format&fit=crop&w=900&q=70" alt="豆花一区９１网工艺栏目展示的黄豆浸泡与打磨过程" width="900" height="600" loading="lazy">
+        <figcaption>豆花一区９１网工艺观察：从选豆、浸泡到点浆，每一步都影响豆花的细腻度。</figcaption>
+      </figure>
+      <div>
+        <p class="eyebrow">Craft</p>
+        <h2 id="craft-title">风味工艺：豆花一区９１网关注的四件小事</h2>
+        <p>豆花一区９１网认为，豆花好不好吃，往往取决于几件不起眼的小事。品牌内容团队走访作坊与家庭厨房，记录稳定可复用的经验。</p>
+        <ul class="checks">
+          <li>选豆：颗粒饱满、色泽均匀的黄豆，豆浆香气更干净，豆花一区９１网会记录不同产区豆子的风味差异。</li>
+          <li>浸泡：水温与时长决定出浆率，豆花一区９１网建议按季节调整浸泡时间，避免豆腥与过软。</li>
+          <li>点浆：石膏、卤水与内酯各有性格，豆花一区９１网在栏目中对比凝固速度与口感层次。</li>
+          <li>温度：从出锅到入口的温差，是豆花一区９１网反复强调的细节，温热时香气最完整。</li>
+        </ul>
+        <a class="btn btn-ghost" href="#topics" style="margin-top:.6rem">阅读更多工艺文章</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Topics</p>
+        <h2 id="topics-title">豆花一区９１网内容栏目：按标签筛选你关心的豆花话题</h2>
+        <p>以下栏目由豆花一区９１网内容团队持续更新，涵盖风味解析、城市寻味与家庭餐桌。使用标签筛选或搜索框，可以快速定位感兴趣的内容。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="craft" aria-pressed="false">风味工艺</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市寻味</button>
+        <button class="chip" data-filter="home" aria-pressed="false">家庭餐桌</button>
+        <div class="search-box">
+          <label for="siteSearch" class="skip">搜索豆花一区９１网内容</label>
+          <input id="siteSearch" type="search" placeholder="搜索豆花一区９１网内容…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div id="articleList">
+        <article class="article" data-cat="craft" data-title="豆花一区９１网点浆方式对比 石膏卤水内酯">
+          <div>
+            <p class="meta">风味工艺 · 2026年11月18日</p>
+            <h3>豆花一区９１网点浆方式对比：石膏、卤水与内酯的三种性格</h3>
+            <p>同样一锅豆浆，换一种凝固方式，豆花的性格就完全不同。豆花一区９１网用同一批豆子做了三轮对照，记录凝固速度、含水量与回味差异。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="36" aria-pressed="false">♡ 点赞 <span class="like-num">36</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.douhua91.example/craft/setting-agents">复制链接</button>
+            </div>
+          </div>
+          <span class="tag">风味工艺</span>
+        </article>
+
+        <article class="article" data-cat="city" data-title="城市寻味 早市豆花地图 豆花一区９１网">
+          <div>
+            <p class="meta">城市寻味 · 2026年10月30日</p>
+            <h3>城市寻味：豆花一区９１网记录的三座早市豆花摊</h3>
+            <p>清晨六点半的蒸汽最能代表一座城市的性格。豆花一区９１网走过三座城市的老街区，记下摊主的火候习惯与食客的固定搭配。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="52" aria-pressed="false">♡ 点赞 <span class="like-num">52</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.douhua91.example/city/morning-market">复制链接</button>
+            </div>
+          </div>
+          <span class="tag">城市寻味</span>
+        </article>
+
+        <article class="article" data-cat="home" data-title="家庭豆花 咸甜搭配 豆花一区９１网">
+          <div>
+            <p class="meta">家庭餐桌 · 2026年10月12日</p>
+            <h3>家庭餐桌：豆花一区９１网分享六种咸甜搭配思路</h3>
+            <p>豆花一区９１网整理了六种在家也能完成的搭配方案，从桂花糖水到香菇肉末，帮助读者按口味与季节自由组合。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="74" aria-pressed="false">♡ 点赞 <span class="like-num">74</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.douhua91.example/home/six-pairings">复制链接</button>
+            </div>
+          </div>
+          <span class="tag">家庭餐桌</span>
+        </article>
+
+        <article class="article" data-cat="craft" data-title="豆花一区９１网 黄豆浸泡时间 水温">
+          <div>
+            <p class="meta">风味工艺 · 2026年9月26日</p>
+            <h3>豆花一区９１网答疑：黄豆浸泡多久，豆浆才够香</h3>
+            <p>浸泡不是越久越好。豆花一区９１网结合季节温差给出参考区间，并解释为何过度浸泡会让豆花失去弹性。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="41" aria-pressed="false">♡ 点赞 <span class="like-num">41</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.douhua91.example/craft/soaking-time">复制链接</button>
+            </div>
+          </div>
+          <span class="tag">风味工艺</span>
+        </article>
+
+        <article class="article" data-cat="city" data-title="豆花一区９１网 城市豆花店 夜间小店">
+          <div>
+            <p class="meta">城市寻味 · 2026年8月19日</p>
+            <h3>夜里十点的甜豆花：豆花一区９１网探访夜间小店</h3>
+            <p>有些城市把豆花留给了夜晚。豆花一区９１网记录了几家营业到深夜的小店，以及它们各自的糖水配方与常客故事。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="63" aria-pressed="false">♡ 点赞 <span class="like-num">63</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.douhua91.example/city/night-shops">复制链接</button>
+            </div>
+          </div>
+          <span class="tag">城市寻味</span>
+        </article>
+
+        <article class="article" data-cat="home" data-title="豆花一区９１网 家庭做法 点浆失败">
+          <div>
+            <p class="meta">家庭餐桌 · 2026年7月8日</p>
+            <h3>点浆失败怎么办：豆花一区９１网整理的五种补救思路</h3>
+            <p>不出花、出水多、口感粗糙，是家庭做豆花最常见的三个问题。豆花一区９１网逐条拆解成因，给出可操作的调整方向。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="88" aria-pressed="false">♡ 点赞 <span class="like-num">88</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://www.douhua91.example/home/troubleshooting">复制链接</button>
+            </div>
+          </div>
+          <span class="tag">家庭餐桌</span>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有找到匹配的豆花一区９１网内容，试试其他标签或关键词。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="scene" aria-labelledby="scene-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Scenes</p>
+        <h2 id="scene-title">豆花一区９１网的城市场景：从早市到深夜灯下</h2>
+        <p>豆花一区９１网把豆花放进具体的生活时间轴里观察。不同时段、不同城市，豆花承担着不同的情绪与功能。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="badge">清晨 · 06:30</span>
+          <h3>早市的蒸汽与咸豆花</h3>
+          <p>豆花一区９１网在多个城市早市观察到，咸豆花往往与油条、烧饼形成固定组合，摊主用一勺卤汁决定整碗的基调。</p>
+        </article>
+        <article class="card">
+          <span class="badge">午后 · 15:00</span>
+          <h3>写字楼旁的甜水铺</h3>
+          <p>下午时段的甜豆花更强调清爽。豆花一区９１网记录了几家小店如何用冰镇糖水与当季水果调整甜度与口感。</p>
+        </article>
+        <article class="card">
+          <span class="badge">深夜 · 22:00</span>
+          <h3>夜归路上的一碗温热</h3>
+          <p>豆花一区９１网发现，夜间小店的豆花往往更简单，一碗温热豆花配少量配料，成为许多人一天结束时的收尾。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voices" aria-labelledby="voices-title">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Voices</p>
+        <h2 id="voices-title">豆花一区９１网用户故事：每个人都有自己的豆花记忆</h2>
+        <p>豆花一区９１网相信，风味最终会落到具体的人身上。以下故事来自用户投稿，经内容团队整理后发布。它们共同构成了豆花一区９１网关于豆花的真实注脚。</p>
+        <ul class="checks">
+          <li>一位在南方长大的读者，用豆花一区９１网的工艺文章复原了外婆的甜豆花配方。</li>
+          <li>一位北方读者分享了自己第一次尝试咸豆花的经历，并把过程写成投稿。</li>
+          <li>一位社区小店店主通过豆花一区９１网的栏目，重新调整了店内的糖水浓度。</li>
+        </ul>
+        <h3 style="margin-top:1.4rem">读者短评</h3>
+        <ul class="comment-list" id="commentList">
+          <li><strong>林间小满</strong><span class="time">2026-11-29</span><br>按豆花一区９１网的方法调整了浸泡时间，豆腥味确实淡了很多，家里人都说口感更细。</li>
+          <li><strong>阿汤不喝汤</strong><span class="time">2026-11-24</span><br>城市寻味那篇写得很有画面感，看完就想去早市走一趟，顺便找找豆花一区９１网提到的摊位。</li>
+          <li><strong>南枝</strong><span class="time">2026-11-20</span><br>希望豆花一区９１网多出一些家庭版的点浆教程，新手真的很需要这种细节说明。</li>
+          <li class="comment-hidden"><strong>麦子青</strong><span class="time">2026-11-15</span><br>咸甜之争在我家持续了十几年，豆花一区９１网的六种搭配让我们终于达成和解。</li>
+          <li class="comment-hidden"><strong>周末豆花</strong><span class="time">2026-11-08</span><br>收藏了好几篇工艺文章，周末准备照着做一次，成功了再来豆花一区９１网打卡。</li>
+        </ul>
+        <button class="mini-btn" id="commentToggle" aria-expanded="false">展开更多星评</button>
+        <button class="mini-btn" id="submitBtn" style="margin-left:.5rem">投稿入口</button>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=900&q=70" alt="豆花一区９１网用户故事配图，木质桌面上摆放的豆花与配料小碟" width="900" height="600" loading="lazy">
+        <figcaption>豆花一区９１网用户故事：桌面上的豆花与配料小碟，是许多人熟悉的日常画面。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">关于豆花一区９１网的常见问答</h2>
+        <p>以下问答汇总了读者最常提到的问题，帮助快速了解豆花一区９１网的内容方向与使用方式。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">豆花一区９１网主要提供哪些内容？</button>
+        <div class="faq-a">豆花一区９１网围绕风味工艺、城市寻味与家庭餐桌三条主线持续更新，内容包括工艺解析、城市小店记录、家庭做法与用户故事。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">豆花一区９１网的内容可以投稿吗？</button>
+        <div class="faq-a">可以。豆花一区９１网欢迎读者分享自己的豆花做法、城市记忆与搭配心得，点击页面中的投稿入口即可查看投稿说明。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">豆花一区９１网会推荐具体店铺吗？</button>
+        <div class="faq-a">豆花一区９１网的城市寻味栏目以观察与记录为主，不提供商业推荐，文章中的店铺均为内容团队实地走访后整理。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何更高效地使用豆花一区９１网的栏目？</button>
+        <div class="faq-a">可以使用内容栏目的标签筛选与搜索框，按风味工艺、城市寻味或家庭餐桌快速定位文章，也可以通过收藏功能保存感兴趣的内容。</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>豆花一区９１网</h3>
+        <p>豆花一区９１网是一份关于豆花的长期记录，关注风味、工艺与日常场景，让清亮的饮食方式被更多人看见。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#craft">风味工艺</a></li>
+          <li><a href="#topics">内容精选</a></li>
+          <li><a href="#scene">城市场景</a></li>
+          <li><a href="#voices">用户故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于品牌</h3>
+        <ul>
+          <li><a href="#origin">品牌起源</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#voices">读者投稿</a></li>
+          <li><a href="#topics">内容搜索</a></li>
+          <li><a href="#faq">使用说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆花一区９１网 · 保留所有权利</span>
+      <span>豆花一区９１网 · 清爽日常记录者</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿说明</h3>
+    <p id="modalText">豆花一区９１网欢迎读者分享自己的豆花做法、城市小店记忆与搭配心得。请在来稿中注明城市、做法要点与口味描述，内容团队会在整理后安排发布。</p>
+    <button class="modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+      Array.prototype.forEach.call(nav.querySelectorAll('a'), function(a){
+        a.classList.toggle('active', a === e.target);
+      });
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var searchInput = document.getElementById('siteSearch');
+  var filterEmpty = document.getElementById('filterEmpty');
+  var currentCat = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    articles.forEach(function(art){
+      var catOk = currentCat === 'all' || art.getAttribute('data-cat') === currentCat;
+      var text = (art.getAttribute('data-title') || '') + ' ' + art.textContent;
+      var keyOk = !currentKeyword || text.toLowerCase().indexOf(currentKeyword.toLowerCase()) !== -1;
+      var show = catOk && keyOk;
+      art.style.display = show ? 'grid' : 'none';
+      if(show) visible++;
+    });
+    filterEmpty.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentKeyword = searchInput.value.trim();
+    applyFilter();
+    if(currentKeyword){
+      showToast(currentKeyword ? '已按“' + currentKeyword + '”筛选豆花一区９１网内容' : '');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentKeyword=''; applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var n = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var on = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        n -= 1;
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('on-like');
+        likeBtn.firstChild.textContent = '♡ 点赞 ';
+        showToast('已取消点赞');
+      } else {
+        n += 1;
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('on-like');
+        likeBtn.firstChild.textContent = '♥ 已赞 ';
+        showToast('感谢点赞，豆花一区９１网已记录');
+      }
+      likeBtn.setAttribute('data-count', n);
+      numEl.textContent = n;
+      return;
+    }
+
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var favOn = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', favOn ? 'false' : 'true');
+      favBtn.classList.toggle('on', !favOn);
+      favBtn.textContent = favOn ? '☆ 收藏' : '★ 已收藏';
+      showToast(favOn ? '已取消收藏' : '已收藏到豆花一区９１网');
+      return;
+    }
+
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var link = copyBtn.getAttribute('data-link');
+      var done = function(){ showToast('链接已复制，可分享给朋友'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ fallbackCopy(link, done); });
+      } else {
+        fallbackCopy(link, done);
+      }
+      return;
+    }
+  });
+
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); cb(); } catch(err){ showToast('复制失败，请手动复制链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = btn.nextElementSibling;
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  commentToggle.addEventListener('click', function(){
+    var hidden = document.querySelectorAll('.comment-hidden');
+    var isExpanded = commentToggle.getAttribute('aria-expanded') === 'true';
+    hidden.forEach(function(li){ li.style.display = isExpanded ? 'none' : 'block'; });
+    commentToggle.setAttribute('aria-expanded', isExpanded ? 'false' : 'true');
+    commentToggle.textContent = isExpanded ? '展开更多星评' : '收起星评';
+  });
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    modalMask.classList.add('show');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modalMask.classList.remove('show'); }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
